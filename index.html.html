@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cure Physiotherapy Clinic | Spine, Joint &amp; Neuro Rehabilitation in Nashik</title>
+  <meta name="description" content="Evidence-based physiotherapy and rehabilitation at Cure Physiotherapy Clinic, Nashik. Led by Dr. Ranjit Mahabal (PT) and Dr. Gouri Mahabal (PT). Call or WhatsApp 8669941239." />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Local MedicalClinic Schema for Google Search SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalClinic",
+    "name": "Cure Physiotherapy Clinic",
+    "medicalSpecialty": "Physiotherapy",
+    "description": "Evidence-based physiotherapy and rehabilitation in Nashik. Spine, Joint, Sports, Post-Operative, and Neurological Rehabilitation.",
+    "telephone": "+918669941239",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Shop No. 205, Second Floor, Shreeji Infinia, Near Metro Mall, Tapovan Road",
+      "addressLocality": "Nashik",
+      "addressRegion": "Maharashtra",
+      "postalCode": "422011",
+      "addressCountry": "IN"
+    },
+    "founder": [
+      {
+        "@type": "Person",
+        "name": "Dr. Ranjit Mahabal (PT)",
+        "jobTitle": "Physiotherapist (BPT)"
+      },
+      {
+        "@type": "Person",
+        "name": "Dr. Gouri Mahabal (PT)",
+        "jobTitle": "Neuro Physiotherapist (MPT Neuro, C/NDT)"
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --navy: #0a3b66;
+      --navy-dark: #072847;
+      --teal: #008b8b;
+      --teal-light: #e6f4f4;
+      --whatsapp: #25d366;
+      --whatsapp-dark: #1ebe5d;
+      --bg-light: #f8fafc;
+      --text-dark: #1e293b;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --white: #ffffff;
+      --radius: 12px;
+      --shadow: 0 4px 20px rgba(10, 59, 102, 0.07);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      color: var(--text-dark);
+      background-color: var(--white);
+      line-height: 1.6;
+      padding-bottom: 72px;
+    }
+
+    @media (min-width: 768px) {
+      body {
+        padding-bottom: 0;
+      }
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Sticky Top Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 0;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+
+    .brand img,
+    .brand-fallback-svg {
+      height: 46px;
+      width: 46px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-title {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.15;
+      letter-spacing: 0.3px;
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--teal);
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+    }
+
+    nav.desktop-links {
+      display: none;
+      gap: 24px;
+      align-items: center;
+    }
+
+    nav.desktop-links a {
+      text-decoration: none;
+      color: var(--text-dark);
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+
+    nav.desktop-links a:hover {
+      color: var(--teal);
+    }
+
+    .header-cta {
+      display: none;
+    }
+
+    @media (min-width: 820px) {
+      nav.desktop-links {
+        display: flex;
+      }
+      .header-cta {
+        display: inline-flex;
+      }
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 22px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.98rem;
+      text-decoration: none;
+      transition: transform 0.15s, background-color 0.2s;
+      cursor: pointer;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background-color: var(--navy);
+      color: var(--white);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--navy-dark);
+    }
+
+    .btn-whatsapp {
+      background-color: var(--whatsapp);
+      color: var(--white);
+    }
+
+    .btn-whatsapp:hover {
+      background-color: var(--whatsapp-dark);
+    }
+
+    .btn-sm {
+      padding: 9px 16px;
+      font-size: 0.9rem;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #f0f9f9 0%, #e8f1f8 100%);
+      padding: 56px 0 48px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-content {
+      max-width: 780px;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.85rem, 4vw, 2.75rem);
+      color: var(--navy);
+      line-height: 1.2;
+      margin-bottom: 14px;
+      font-weight: 800;
+    }
+
+    .hero-motto {
+      font-size: 1.12rem;
+      font-weight: 600;
+      color: var(--teal);
+      font-style: italic;
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      margin-bottom: 28px;
+      max-width: 660px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    /* Sections General */
+    section {
+      padding: 60px 0;
+    }
+
+    section.alt-bg {
+      background-color: var(--bg-light);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 40px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.5rem, 3vw, 2.05rem);
+      color: var(--navy);
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .section-accent {
+      width: 56px;
+      height: 4px;
+      background: var(--teal);
+      margin: 10px auto 0;
+      border-radius: 2px;
+    }
+
+    /* Services Grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 22px;
+    }
+
+    .service-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow);
+      border-top: 4px solid var(--teal);
+    }
+
+    .service-card h3 {
+      color: var(--navy);
+      font-size: 1.15rem;
+      margin-bottom: 10px;
+      font-weight: 700;
+    }
+
+    .service-card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .approaches-strip {
+      margin-top: 32px;
+      background: var(--teal-light);
+      border: 1px solid #c5e6e6;
+      border-radius: var(--radius);
+      padding: 18px 22px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px 28px;
+      font-weight: 600;
+      color: var(--navy);
+      font-size: 0.95rem;
+    }
+
+    .approaches-strip span::before {
+      content: "✓ ";
+      color: var(--teal);
+      font-weight: 800;
+    }
+
+    /* Doctors Grid */
+    .doctors-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 24px;
+    }
+
+    .doctor-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: var(--shadow);
+    }
+
+    .doctor-name {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+
+    .doctor-qual {
+      display: inline-block;
+      background: var(--teal-light);
+      color: var(--teal);
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 4px 12px;
+      border-radius: 6px;
+      margin-bottom: 14px;
+    }
+
+    .doctor-card p {
+      color: var(--text-muted);
+      font-size: 0.96rem;
+    }
+
+    /* Clinic Setup Gallery */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .gallery-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .gallery-card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      display: block;
+      background-color: #e6f4f4;
+    }
+
+    .photo-placeholder {
+      display: none;
+      width: 100%;
+      height: 250px;
+      background: linear-gradient(135deg, #e6f4f4 0%, #dbeafe 100%);
+      color: var(--navy);
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .gallery-caption {
+      padding: 18px 20px;
+    }
+
+    .gallery-caption h3 {
+      font-size: 1.05rem;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .gallery-caption p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    /* Visit & Contact Section */
+    .visit-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: var(--shadow);
+    }
+
+    @media (min-width: 820px) {
+      .visit-grid {
+        grid-template-columns: 1.1fr 1fr;
+        align-items: stretch;
+      }
+    }
+
+    .contact-item {
+      margin-bottom: 20px;
+    }
+
+    .contact-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .contact-label {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      font-weight: 700;
+      color: var(--teal);
+      margin-bottom: 4px;
+    }
+
+    .contact-value {
+      font-size: 1.05rem;
+      color: var(--text-dark);
+      font-weight: 600;
+    }
+
+    .contact-value a {
+      color: var(--navy);
+      text-decoration: none;
+    }
+
+    .contact-value a:hover {
+      text-decoration: underline;
+    }
+
+    .map-box {
+      min-height: 260px;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .map-box iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 260px;
+      border: 0;
+      display: block;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--navy);
+      color: var(--white);
+      text-align: center;
+      padding: 28px 20px;
+      font-size: 0.95rem;
+    }
+
+    footer strong {
+      color: #7ee8e8;
+    }
+
+    /* Sticky Bottom Action Bar (Mobile Only) */
+    .mobile-sticky-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 200;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: var(--white);
+      box-shadow: 0 -3px 14px rgba(0, 0, 0, 0.12);
+    }
+
+    .mobile-sticky-bar a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 15px 10px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.98rem;
+      color: var(--white);
+    }
+
+    .mobile-sticky-bar .sticky-call {
+      background: var(--navy);
+    }
+
+    .mobile-sticky-bar .sticky-wa {
+      background: var(--whatsapp);
+    }
+
+    @media (min-width: 768px) {
+      .mobile-sticky-bar {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <!-- Displays logo.png when saved in the same folder; falls back cleanly to a spine icon if missing -->
+        <img
+          src="logo.png"
+          alt="Cure Physiotherapy Clinic Logo"
+          onerror="this.style.display='none'; document.getElementById('logo-fallback').style.display='block';"
+        />
+        <svg id="logo-fallback" class="brand-fallback-svg" style="display:none;" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M26 10C14 18 10 38 22 52" stroke="#008b8b" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="36" cy="14" r="5" fill="#0a3b66"/>
+          <path d="M22 56C34 44 36 28 52 10" stroke="#0a3b66" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="28" cy="24" r="2.5" fill="#008b8b"/>
+          <circle cx="27" cy="31" r="2.8" fill="#008b8b"/>
+          <circle cx="26" cy="38" r="2.5" fill="#008b8b"/>
+          <circle cx="24" cy="45" r="2.2" fill="#008b8b"/>
+        </svg>
+
+        <div class="brand-text">
+          <span class="brand-title">CURE PHYSIOTHERAPY CLINIC</span>
+          <span class="brand-sub">Spine • Joint • Neuro Rehabilitation</span>
+        </div>
+      </a>
+
+      <nav class="desktop-links" aria-label="Primary Navigation">
+        <a href="#services">Services</a>
+        <a href="#doctors">Physiotherapists</a>
+        <a href="#clinic">Clinic Setup</a>
+        <a href="#visit">Visit &amp; Contact</a>
+      </nav>
+
+      <a href="tel:+918669941239" class="btn btn-primary btn-sm header-cta">Call 8669941239</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-content">
+        <h1>Physiotherapy &amp; Rehabilitation Services</h1>
+        <p class="hero-motto">Supporting recovery. Restoring function. Improving quality of life.</p>
+        <p>
+          At Cure Physiotherapy Clinic, we provide individualised, evidence-based physiotherapy to help you relieve pain, rebuild strength, and move with confidence.
+        </p>
+        <div class="hero-buttons">
+          <a href="tel:+918669941239" class="btn btn-primary">Call Now: 8669941239</a>
+          <a href="https://wa.me/918669941239?text=Hello%20Cure%20Physiotherapy%20Clinic%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">Book on WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+      <div class="container">
+        <div class="section-header">
+          <h2>Comprehensive Physiotherapy &amp; Rehab Services</h2>
+          <div class="section-accent"></div>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <h3>Orthopaedic &amp; Musculoskeletal Rehabilitation</h3>
+            <p>Targeted care for neck pain, lower back pain, sciatica, knee pain, frozen shoulder, slip disc, and joint stiffness to restore pain-free daily movement.</p>
+          </article>
+
+          <article class="service-card">
+            <h3>Neurological Rehabilitation</h3>
+            <p>Specialized neuro-physiotherapy and functional recovery programs for stroke rehabilitation, balance disorders, nerve injuries, and mobility retraining.</p>
+          </article>
+
+          <article class="service-card">
+            <h3>Sports Injury Rehabilitation</h3>
+            <p>Structured recovery, strength conditioning, and injury-prevention plans for ligament sprains, muscle strains, and return-to-sport readiness.</p>
+          </article>
+
+          <article class="service-card">
+            <h3>Post-Operative Rehabilitation</h3>
+            <p>Guided post-surgical physiotherapy following knee or hip replacement, spine surgery, ligament reconstruction, and fracture fixation.</p>
+          </article>
+        </div>
+
+        <div class="approaches-strip" aria-label="Core Treatment Approaches">
+          <span>Neck, Back &amp; Knee Pain Management</span>
+          <span>Individualized Exercise Therapy</span>
+          <span>Advanced Electrotherapy</span>
+          <span>Hands-On Manual Therapy</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Physiotherapists Section -->
+    <section id="doctors" class="alt-bg">
+      <div class="container">
+        <div class="section-header">
+          <h2>Experienced, Patient-Focused Care</h2>
+          <div class="section-accent"></div>
+        </div>
+
+        <div class="doctors-grid">
+          <article class="doctor-card">
+            <h3 class="doctor-name">Dr. Ranjit Mahabal (PT)</h3>
+            <span class="doctor-qual">BPT</span>
+            <p>Focused on orthopaedic, spine, and musculoskeletal pain management, combining manual therapy with progressive exercise rehabilitation.</p>
+          </article>
+
+          <article class="doctor-card">
+            <h3 class="doctor-name">Dr. Gouri Mahabal (PT)</h3>
+            <span class="doctor-qual">MPT (Neuro), C/NDT</span>
+            <p>Specializes in neurological rehabilitation and neuro-developmental therapy, helping patients regain balance, coordination, and functional independence.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Clinic Setup Gallery -->
+    <section id="clinic">
+      <div class="container">
+        <div class="section-header">
+          <h2>Modern, Clean &amp; Well-Equipped Treatment Space</h2>
+          <div class="section-accent"></div>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card">
+            <img
+              src="clinic-1.jpg"
+              alt="Electrotherapy and treatment beds at Cure Physiotherapy Clinic"
+              loading="lazy"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="photo-placeholder">Place <code>clinic-1.jpg</code> in the same folder as <code>index.html</code></div>
+            <figcaption class="gallery-caption">
+              <h3>Electrotherapy &amp; Treatment Bays</h3>
+              <p>Dedicated treatment beds and modern electrotherapy modalities for targeted pain relief and tissue recovery.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img
+              src="clinic-2.jpg"
+              alt="Consultation and rehabilitation zone at Cure Physiotherapy Clinic"
+              loading="lazy"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="photo-placeholder">Place <code>clinic-2.jpg</code> in the same folder as <code>index.html</code></div>
+            <figcaption class="gallery-caption">
+              <h3>Consultation &amp; Rehabilitation Zone</h3>
+              <p>Spacious, bright, and hygienic assessment and therapy area designed for comfortable one-on-one sessions.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit & Contact Section -->
+    <section id="visit" class="alt-bg">
+      <div class="container">
+        <div class="section-header">
+          <h2>Clinic Location, Timings &amp; Contact</h2>
+          <div class="section-accent"></div>
+        </div>
+
+        <div class="visit-grid">
+          <div>
+            <div class="contact-item">
+              <div class="contact-label">Clinic Address</div>
+              <div class="contact-value">
+                Shop No. 205, Second Floor, Shreeji Infinia,<br />
+                Near Metro Mall, Tapovan Road,<br />
+                Nashik – 422011, Maharashtra
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-label">Call / WhatsApp</div>
+              <div class="contact-value">
+                <a href="tel:+918669941239">8669941239</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-label">Clinic Timings</div>
+              <div class="contact-value">
+                Monday – Saturday: 9:30 AM – 1:30 PM &amp; 5:00 PM – 8:30 PM<br />
+                Sunday: By Appointment / Closed
+              </div>
+            </div>
+
+            <div class="hero-buttons" style="margin-top: 22px;">
+              <a href="tel:+918669941239" class="btn btn-primary btn-sm">Call 8669941239</a>
+              <a href="https://wa.me/918669941239?text=Hello%20Cure%20Physiotherapy%20Clinic%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm">WhatsApp Us</a>
+              <a href="https://www.google.com/maps/search/?api=1&query=Cure+Physiotherapy+Clinic+Shreeji+Infinia+Tapovan+Road+Nashik+422011" target="_blank" rel="noopener noreferrer" class="btn btn-sm" style="border: 1px solid var(--navy); color: var(--navy);">Open in Google Maps</a>
+            </div>
+          </div>
+
+          <div class="map-box">
+            <iframe
+              title="Cure Physiotherapy Clinic Location Map"
+              src="https://maps.google.com/maps?q=Shreeji%20Infinia%20Near%20Metro%20Mall%20Tapovan%20Road%20Nashik%20422011&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p><strong>Move Better. Live Healthier.</strong> — &copy; 2026 Cure Physiotherapy Clinic, Nashik.</p>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Call & WhatsApp Bar -->
+  <div class="mobile-sticky-bar">
+    <a href="tel:+918669941239" class="sticky-call">Call 8669941239</a>
+    <a href="https://wa.me/918669941239?text=Hello%20Cure%20Physiotherapy%20Clinic%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer" class="sticky-wa">WhatsApp Us</a>
+  </div>
+
+</body>
+</html>
